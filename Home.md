@@ -11,3 +11,6 @@ This project page is for **Korean Train Set**, a NewGRF of [OpenTTD](http://www.
  * 작가(Jakga) (angryphw@naver.com) - Graphics for Daegu Line 3
  * 초저항(Chojeohang) (yunggu7410@naver.com) - Graphics for Busan Line 4 tracks and vehicles
  * 오픈기차(OPENTTD-gun) (gks3900@naver.com) - Graphic edits
+
+## 번역가(Translators)
+ * Spanish (SilverSurferZzZ)
