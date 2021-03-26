@@ -1,38 +1,38 @@
 | Code | Author | Reference |
 |--------|--------|-------|
 | ``U100_by_TELK`` (sample) | [@telk5093](https://github.com/telk5093) | |
-| ``BIDULGI_CDC`` | | |
-| ``CDC`` | | |
-| ``NDC`` | Original: unknwon<br />Modified by [@kiwitreekor](https://github.com/kiwitreekor) | modified: [#15](https://github.com/KoreanGRF/KoreanTrainSet/issues/9) |
+| ``MIKA3`` | [@troy7737](https://github.com/troy7737) | [#37](https://github.com/KoreanGRF/KoreanTrainSet/issues/37) |
+| ``PASHI5`` | [@troy7737](https://github.com/troy7737) | [#37](https://github.com/KoreanGRF/KoreanTrainSet/issues/37) |
+| ``MATE2`` | [@troy7737](https://github.com/troy7737) | [#37](https://github.com/KoreanGRF/KoreanTrainSet/issues/37) |
+| ``CDC`` | skyu<br />[@telk5093](https://github.com/telk5093) | |
+| ``BIDULGI_CDC`` | [@troy7737](https://github.com/troy7737) | [#40](https://github.com/KoreanGRF/KoreanTrainSet/issues/40) |
+| ``NDC`` | Original: unknown<br />Modified by [@kiwitreekor](https://github.com/kiwitreekor) | modified: [#15](https://github.com/KoreanGRF/KoreanTrainSet/issues/15) |
 | ``DEC`` | [@kiwitreekor](https://github.com/kiwitreekor), [@kimgas](https://github.com/kimgas) | [#15](https://github.com/KoreanGRF/KoreanTrainSet/issues/15) |
 | ``EEC`` | [@kiwitreekor](https://github.com/kiwitreekor), [@kimgas](https://github.com/kimgas) | [#15](https://github.com/KoreanGRF/KoreanTrainSet/issues/15) |
 | ``K4x00`` | | |
-| ``A-train_wagon`` | | |
-| ``K7000`` | | |
+| A-train and its wagon | [@kiwitreekor](https://github.com/kiwitreekor), [@kimgas](https://github.com/kimgas) | [#15](https://github.com/KoreanGRF/KoreanTrainSet/issues/15) |
+| ``K7000`` | skyu | |
+| ``K7x00`` | skyu | |
 | ``K7600`` | [@kiwitreekor](https://github.com/kiwitreekor) | |
-| ``K7x00`` | | |
-| ``K8000`` | | |
-| ``K8500`` | | |
-| ``K8x00`` | | |
+| ``K8000`` | skyu | |
+| ``K8x00`` | skyu | |
+| ``K8500`` | skyu | |
 | ``EUM`` | | |
-| ``KTX1N`` | | |
+| ``KTX1N`` | skyu | |
 | ``KTX2N`` | | |
 | ``SRT`` | | |
-| ``NURIRO`` | | |
-| ``DHC`` | | |
+| ``NURIRO`` | [@telk5093](https://github.com/telk5093)<br />(original: ``ITX_CHEONGCHUN``) | |
+| ``DHC`` | skyu<br />modified by [@telk5093](https://github.com/telk5093) | modified: [#34](https://github.com/KoreanGRF/KoreanTrainSet/issues/34) |
 | ``ITX-saemaeul`` | | |
-| ``MIKA3`` | | |
-| ``PASHI5`` | | |
-| ``MATE2`` | | |
 | ``BUSANGIMHAE`` | | |
-| ``BUSAN_4K`` | | |
+| ``BUSAN_4K`` | 초저항 | |
 | ``DAEGU_3K_1`` | | |
 | ``DAEGU_3K_2`` | | |
 | ``GIMPO_1K`` | | |
 | ``INCHEON_METRO_2K`` | | |
-| ``U100`` | | |
+| ``U100`` | [@troy7737](https://github.com/troy7737) | [#33](https://github.com/KoreanGRF/KoreanTrainSet/issues/33) |
 | ``UL000`` | | |
-| ``Y100`` | | |
+| ``Y100`` | [@telk5093](https://github.com/telk5093) | |
 | ``AREX_1K_NONSTOP`` | skyu | |
 | ``AREX_1K_NONSTOP_ORANGE`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#6](https://github.com/KoreanGRF/KoreanTrainSet/issues/6) |
 | ``AREX_2K`` | skyu | |
@@ -42,28 +42,28 @@
 | ``BUSAN_METRO_3K`` | | |
 | ``DAEGU_METRO_1K`` | | |
 | ``DAEGU_METRO_2K`` | | |
-| ``DAEJEON_METRO_1K`` | | |
-| ``GWANGJU_METRO_1K`` | | |
-| ``361K_VVVF`` | | |
-| ``386K_ITX_CHEONGCHUN`` | | |
-| ``INCHEON_METRO_1K_VVVF_1ST`` | | |
-| ``INCHEON_METRO_1K_VVVF_2ND`` | | |
-| ``1K_RHEO_FIRST_1`` | | |
-| ``1K_RHEO_FIRST_2`` | | |
-| ``1K_RHEO_MODIFIED_1`` | | |
-| ``1K_RHEO_MODIFIED_2`` | | |
-| ``1K_RHEO_MODIFIED_3`` | | |
-| ``1K_RHEO_NEW_1`` | | |
-| ``1K_RHEO_NEW_2`` | | |
-| ``311K_1`` | | |
-| ``311K_2`` | | |
-| ``321K_BIKE`` | | |
-| ``371K_381K_1ST`` | | |
-| ``371K_BLANK`` | | |
-| ``381K_2ND`` | | |
-| ``391K`` | | |
-| ``3XXK_AL`` | | |
-| ``3XXK_ST`` | | |
+| ``DAEJEON_METRO_1K`` | 오픈기차 | |
+| ``GWANGJU_METRO_1K`` | 오픈기차 | |
+| ``361K_VVVF`` | skyu | |
+| ``386K_ITX_CHEONGCHUN`` | skyu | |
+| ``INCHEON_METRO_1K_VVVF_1ST`` | skyu | |
+| ``INCHEON_METRO_1K_VVVF_2ND`` | [@telk5093](https://github.com/telk5093)<br />(original: ``INCHEON_METRO_1K_VVVF_1ST`` | |
+| ``1K_RHEO_FIRST_1`` | skyu | |
+| ``1K_RHEO_FIRST_2`` | skyu | |
+| ``1K_RHEO_MODIFIED_1`` | skyu | |
+| ``1K_RHEO_MODIFIED_2`` | skyu | |
+| ``1K_RHEO_MODIFIED_3`` | skyu | |
+| ``1K_RHEO_NEW_1`` | skyu | |
+| ``1K_RHEO_NEW_2`` | skyu | |
+| ``311K_1`` | skyu | |
+| ``311K_2`` | skyu | |
+| ``321K_BIKE`` | 오픈기차 | |
+| ``371K_381K_1ST`` | skyu | |
+| ``371K_BLANK`` | skyu | |
+| ``381K_2ND`` | skyu | |
+| ``391K`` | skyu | |
+| ``3XXK_AL`` | skyu | |
+| ``3XXK_ST`` | skyu | |
 | ``LINE_1_2019`` | | |
 | ``SMETRO_1K_RHEO_FIRST`` | | |
 | ``SMETRO_1K_RHEO_MODIFIED`` | | |
@@ -89,14 +89,14 @@
 | ``SMETRO_4K_VVVF_3RD`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#12](https://github.com/KoreanGRF/KoreanTrainSet/issues/12) |
 | ``SMETRO_5K_1ST_2ND`` | | |
 | ``SMETRO_5K_3RD`` | Maybe [@telk5093](https://github.com/telk5093)<br>(original: skyu, modified by from Line 5) |  |
-| ``SMETRO_5K_4TH`` | | |
-| ``SMETRO_6K_1ST`` | | |
-| ``SMETRO_7K_1ST`` | | |
+| ``SMETRO_5K_4TH`` | [@kimgas](https://github.com/kimgas) | [#41](https://github.com/KoreanGRF/KoreanTrainSet/issues/41) |
+| ``SMETRO_6K_1ST`` | skyu | |
+| ``SMETRO_7K_1ST`` | skyu  | |
 | ``SMETRO_7K_2ND`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#13](https://github.com/KoreanGRF/KoreanTrainSet/issues/13) |
-| ``SMETRO_8K_1ST`` | | |
-| ``SMETRO_9K_1ST`` | | |
-| ``SMETRO_SR0X`` | | |
-| ``D00`` | | |
+| ``SMETRO_8K_1ST`` | skyu | |
+| ``SMETRO_9K_1ST`` | skyu | |
+| ``SMETRO_SR0X`` | skyu | |
+| ``D00`` | skyu | |
 | ``351K_VVVF_1ST`` | | |
 | ``351K_VVVF_2ND`` | | |
 | ``351K_VVVF_3RD`` | | |
