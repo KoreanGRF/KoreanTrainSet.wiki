@@ -22,13 +22,13 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | *8100 Electronic Locomotive*     | (no entry)          | **150 km/h** | **220 km/h** |      | **5200 kW** |  **88 t** | 1972 |
 | 8x00 Electronic Locomotive       | ``K8x00``           | **150 km/h** | **220 km/h** |      | **5200 kW** |  **88 t** | 1990 |
 | 8500 Electronic Locomotive       | ``K8500``           | **150 km/h** | **165 km/h** |      |  6600 kW | **132 t** | 2012 |
-| KTX-EUM                          | ``EUM``             |   260 km/h   |   286 km/h   |   76 |  8800 kW |  53 t | 2019 |
-| KTX-1                            | ``KTX1N``           |   300 km/h   |   300 km/h   |      | 13200 kW |  68 t | 2004 |
-| KTX-Sancheon                     | ``KTX2N``           |   300 km/h   |   300 km/h   |      |  8800 kW |  68 t | 2009 |
-| SRT                              | ``SRT``             |   300 km/h   |   300 km/h   |      |  8800 kW |  20 t | 2015 |
+| KTX-EUM                          | ``EUM``             | **260 km/h** | **286 km/h** |   76 |  8800 kW |  53 t | 2019 |
+| KTX-1                            | ``KTX1N``           | **305 km/h** | **320 km/h** |      | 13200 kW |  68 t | 2004 |
+| KTX-Sancheon                     | ``KTX2N``           | **305 km/h** | **320 km/h** |      |  8800 kW |  68 t | 2009 |
+| SRT                              | ``SRT``             | **305 km/h** | **320 km/h** |      |  8800 kW |  20 t | 2015 |
 | New Diesel Car (NDC)             | ``NDC``             |   130 km/h   |   130 km/h   |   44 |   455 kW |  50 t | 1984 |
 | Nuriro                           | ``NURIRO``          |   150 km/h   |   150 km/h   |   64 |  4000 kW |  55 t | 2010 |
-| Diesel Hydraulic Car (DHC, PP)   | ``DHC``             |   150 km/h   |   150 km/h   |   22 |  4474 kW | **70 t** | 1987 |
+| Diesel Hydraulic Car (DHC, PP)   | ``DHC``             | **150 km/h** | **150 km/h** |   22 |  4474 kW | **70 t** | 1987 |
 | ITX-Saemaeul                     | ``ITX_SAEMAEUL``    |   150 km/h   |   150 km/h   |   44 |  6000 kW |  45 t | 2014 |
 | Busan-Gimhae LRT                 | ``BUSANGIMHAE``     |    70 km/h   |    70 km/h   |  100 |   500 kW |  20 t | 2011 |
 | Busan Line 4                     | ``BUSAN_METRO_4``   |    70 km/h   |    70 km/h   |   42 |  1000 kW |  20 t | 2011 |
