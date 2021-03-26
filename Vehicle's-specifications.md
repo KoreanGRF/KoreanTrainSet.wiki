@@ -6,9 +6,9 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 
 | Name                             | Code                | Speed        | Speed (designed) | Capacity | Power    | Weight | Introduction |
 |----------------------------------|---------------------|--------------|------------------|----------|----------|--------|--------------|
-| Mate 2                           | ``MATE2``           |    90 km/h   |    90 km/h   |      |  1074 kW | 113 t | 1943 |
-| Mika 3                           | ``MIKA3``           |    90 km/h   |    90 km/h   |      |   726 kW | 113 t | 1927 |
-| Pashi 5                          | ``PASHI5``          |   110 km/h   |   110 km/h   |      |   790 kW | 113 t | 1939 |
+| Mate 2                           | ``MATE2``           |    90 km/h   |    90 km/h   |      |  1074 kW | **156 t** | **1927** |
+| Pashi 5                          | ``PASHI5``          |   110 km/h   |   110 km/h   |      |   790 kW | **160 t** | **1939** |
+| Mika 3                           | ``MIKA3``           |    90 km/h   |    90 km/h   |      |   726 kW | **113 t** | **1943** |
 | Bidulgi passenger car            | ``BIDULGI_CAR``     |   110 km/h   |   110 km/h   |  100 |          |  34 t | 1927 |
 | Bidulgi Commuter                 | ``BIDULGI_CDC``     |   110 km/h   |   110 km/h   |  150 |   261 kW |  37 t | 1961 |
 | Commuter Diesel Car (CDC)        | ``CDC``             |   120 km/h   |   120 km/h   |   64 |   800 kW |  50 t | 2010 |
@@ -20,7 +20,7 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | 7600 Diesel Locomotive           | ``K7600``           | **150 km/h** | **165 km/h** |      |  2602 kW |  20 t | 2014 |
 | 8000 Electronic Locomotive       | ``K8000``           |    90 km/h   |    90 km/h   |      |  3952 kW | 132 t | 1972 |
 | *8100 Electronic Locomotive*     | (no entry)          | **150 km/h** | **220 km/h** |      |  3952 kW | 132 t | 1972 |
-| 8x00 Electronic Locomotive       | ``K8x00``           |   150 km/h   |   150 km/h   |      |  5200 kW | 132 t | 1990 |
+| 8x00 Electronic Locomotive       | ``K8x00``           | **150 km/h** | **220 km/h** |      |  5200 kW | 132 t | 1990 |
 | 8500 Electronic Locomotive       | ``K8500``           |   150 km/h   |   150 km/h   |      |  6600 kW | 132 t | 2012 |
 | KTX-EUM                          | ``EUM``             |   260 km/h   |   260 km/h   |   76 |  8800 kW |  53 t | 2019 |
 | KTX-1                            | ``KTX1N``           |   300 km/h   |   300 km/h   |      | 13200 kW |  68 t | 2004 |
