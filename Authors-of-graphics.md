@@ -3,8 +3,9 @@
 | ``U100_by_TELK`` (sample) | [@telk5093](https://github.com/telk5093) | |
 | ``BIDULGI_CDC`` | | |
 | ``CDC`` | | |
-| ``DEC`` | | |
-| ``EEC`` | | |
+| ``NDC`` | Original: unknwon<br />Modified by [@kiwitreekor](https://github.com/kiwitreekor) | modified: [#15](https://github.com/KoreanGRF/KoreanTrainSet/issues/9) |
+| ``DEC`` | [@kiwitreekor](https://github.com/kiwitreekor), [@kimgas](https://github.com/kimgas) | [#15](https://github.com/KoreanGRF/KoreanTrainSet/issues/15) |
+| ``EEC`` | [@kiwitreekor](https://github.com/kiwitreekor), [@kimgas](https://github.com/kimgas) | [#15](https://github.com/KoreanGRF/KoreanTrainSet/issues/15) |
 | ``K4x00`` | | |
 | ``A-train_wagon`` | | |
 | ``K7000`` | | |
@@ -17,7 +18,6 @@
 | ``KTX1N`` | | |
 | ``KTX2N`` | | |
 | ``SRT`` | | |
-| ``NDC`` | | |
 | ``NURIRO`` | | |
 | ``DHC`` | | |
 | ``ITX-saemaeul`` | | |
@@ -34,7 +34,7 @@
 | ``UL000`` | | |
 | ``Y100`` | | |
 | ``AREX_1K_NONSTOP`` | skyu | |
-| ``AREX_1K_NONSTOP_ORANGE`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#9](https://github.com/KoreanGRF/KoreanTrainSet/issues/6) |
+| ``AREX_1K_NONSTOP_ORANGE`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#6](https://github.com/KoreanGRF/KoreanTrainSet/issues/6) |
 | ``AREX_2K`` | skyu | |
 | ``BUSAN_METRO_1K_1ST`` | | |
 | ``BUSAN_METRO_1K_2ND`` | | |
@@ -86,13 +86,13 @@
 | ``341K_VVVF_2ND_1`` | | |
 | ``341K_VVVF_2ND_2`` | | |
 | ``LINE_4_2019`` | | |
-| ``SMETRO_4K_VVVF_3RD`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#9](https://github.com/KoreanGRF/KoreanTrainSet/issues/12) |
+| ``SMETRO_4K_VVVF_3RD`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#12](https://github.com/KoreanGRF/KoreanTrainSet/issues/12) |
 | ``SMETRO_5K_1ST_2ND`` | | |
 | ``SMETRO_5K_3RD`` | Maybe [@telk5093](https://github.com/telk5093)<br>(original: skyu, modified by from Line 5) |  |
 | ``SMETRO_5K_4TH`` | | |
 | ``SMETRO_6K_1ST`` | | |
 | ``SMETRO_7K_1ST`` | | |
-| ``SMETRO_7K_2ND`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#9](https://github.com/KoreanGRF/KoreanTrainSet/issues/13) |
+| ``SMETRO_7K_2ND`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#13](https://github.com/KoreanGRF/KoreanTrainSet/issues/13) |
 | ``SMETRO_8K_1ST`` | | |
 | ``SMETRO_9K_1ST`` | | |
 | ``SMETRO_SR0X`` | | |
