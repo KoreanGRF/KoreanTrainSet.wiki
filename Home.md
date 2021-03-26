@@ -4,10 +4,13 @@
 # Contributors
  * TELK (telk5093@gmail.com / http://telk.kr) - NML Codes and graphic edits
  * skyu (skyu2947@gmail.com) - Major Graphics
- * 라스(Las) (wlq10000@naver.com) - Graphic edits
- * 작가(Jakga) (angryphw@naver.com) - Graphics for Daegu Line 3
+ * 라스(Las) (wlq10000@naver.com) - Graphics
+ * 작가(Jakga) (angryphw@naver.com) - Graphics
  * 초저항(Chojeohang) (yunggu7410@naver.com) - Graphics for Busan Line 4 tracks and vehicles
- * 오픈기차(OPENTTD-gun) (gks3900@naver.com) - Graphic edits
+ * 오픈기차(OPENTTD-gun) (gks3900@naver.com) - Graphics
+ * [@kiwitreekor](https://github.com/kiwitreekor) - Graphics
+ * [@troy7737](https://github.com/troy7737) - Graphics
+ * [@kimgas](https://github.com/kimgas)
 
 ## Translators
  * Spanish (SilverSurferZzZ)
