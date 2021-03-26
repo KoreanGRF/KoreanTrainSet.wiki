@@ -64,9 +64,9 @@
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/3XXK_AL.png?raw=true) | ``3XXK_AL`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/3XXK_ST.png?raw=true) | ``3XXK_ST`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/LINE_1_2019.png?raw=true) | ``LINE_1_2019`` | [@kiwitreekor](https://github.com/kiwitreekor) |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/SMETRO_1K_RHEO_FIRST.png?raw=true) | ``SMETRO_1K_RHEO_FIRST`` | | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/SMETRO_1K_RHEO_MODIFIED.png?raw=true) | ``SMETRO_1K_RHEO_MODIFIED`` | | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/SMETRO_1K_VVVF.png?raw=true) | ``SMETRO_1K_VVVF`` | | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/SMETRO_1K_RHEO_FIRST.png?raw=true) | ``SMETRO_1K_RHEO_FIRST`` | skyu | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/SMETRO_1K_RHEO_MODIFIED.png?raw=true) | ``SMETRO_1K_RHEO_MODIFIED`` | skyu | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/SMETRO_1K_VVVF.png?raw=true) | ``SMETRO_1K_VVVF`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_2/2K_CHOPPER.png?raw=true) | ``2K_CHOPPER`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_2/2K_MELCO.png?raw=true) | ``2K_MELCO`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_2/2K_RHEO_MODIFIED.png?raw=true) | ``2K_RHEO_MODIFIED`` | skyu | |
@@ -142,8 +142,8 @@
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_PAPR.png?raw=true) | ``cargo_PAPR`` | 〃 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_PIPE.png?raw=true) | ``cargo_PIPE`` | 〃 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_STEL.png?raw=true) | ``cargo_STEL`` | 〃 | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_TYRE.png?raw=true) | ``cargo_TYRE`` | 〃 | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_VBOD.png?raw=true) | ``cargo_VBOD`` | 〃 | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_TYRE.png?raw=true) | ``cargo_TYRE`` | 〃<br />Modified by [@telk5093](https://github.com/telk5093) | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_VBOD.png?raw=true) | ``cargo_VBOD`` | [@kiwitreekor](https://github.com/kiwitreekor) | [https://cafe.naver.com/ottd/15106](https://cafe.naver.com/ottd/15106) |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_VEHI.png?raw=true) | ``cargo_VEHI`` | 〃 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_WDPR.png?raw=true) | ``cargo_WDPR`` | 〃 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/stake_car/cargo_WOOD.png?raw=true) | ``cargo_WOOD`` | 〃 | |
