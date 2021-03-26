@@ -36,7 +36,7 @@
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/arex/AREX_1K_NONSTOP_ORANGE.png?raw=true) | ``AREX_1K_NONSTOP_ORANGE`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#6](https://github.com/KoreanGRF/KoreanTrainSet/issues/6) |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/arex/AREX_2K.png?raw=true) | ``AREX_2K`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/busan_metro_1/BUSAN_METRO_1K_1ST.png?raw=true) | ``BUSAN_METRO_1K_1ST`` | 오픈기차 | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/busan_metro_1/BUSAN_METRO_1K_2ND.png?raw=true) | ``BUSAN_METRO_1K_2ND`` |  | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/busan_metro_1/BUSAN_METRO_1K_2ND.png?raw=true) | ``BUSAN_METRO_1K_2ND`` | 오픈기차 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/busan_metro_2/BUSAN_METRO_2K.png?raw=true) | ``BUSAN_METRO_2K`` | 오픈기차 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/busan_metro_3/BUSAN_METRO_3K.png?raw=true) | ``BUSAN_METRO_3K`` | 오픈기차 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/daegu_metro_1/DAEGU_METRO_1K.png?raw=true) | ``DAEGU_METRO_1K`` | 오픈기차 | |
