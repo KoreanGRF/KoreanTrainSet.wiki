@@ -28,9 +28,9 @@
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/daegu_metro_3/DAEGU_3K_1.png?raw=true) | ``DAEGU_3K_1`` | Jakga? | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/daegu_metro_3/DAEGU_3K_2.png?raw=true) | ``DAEGU_3K_2`` | Jakga? | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/gimpo_goldline/GIMPO_1K.png?raw=true) | ``GIMPO_1K`` | | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/incheon_metro_2/INCHEON_METRO_2K.png?raw=true) | ``INCHEON_METRO_2K`` | Las | [https://cafe.naver.com/ottd/10466](https://cafe.naver.com/ottd/10466) |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/incheon_metro_2/INCHEON_METRO_2K.png?raw=true) | ``INCHEON_METRO_2K`` | Las | [https://cafe.naver.com/ottd/10435](https://cafe.naver.com/ottd/10435) |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/uijeongbu/U100.png?raw=true) | ``U100`` | [@troy7737](https://github.com/troy7737) | [#33](https://github.com/KoreanGRF/KoreanTrainSet/issues/33) |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/uisinseol/UL000.png?raw=true) | ``UL000`` | | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/uisinseol/UL000.png?raw=true) | ``UL000`` | Las | [https://cafe.naver.com/ottd/10435](https://cafe.naver.com/ottd/10435) |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/yongin_everline/Y100.png?raw=true) | ``Y100`` | [@telk5093](https://github.com/telk5093) | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/arex/AREX_1K_NONSTOP.png?raw=true) | ``AREX_1K_NONSTOP`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/arex/AREX_1K_NONSTOP_ORANGE.png?raw=true) | ``AREX_1K_NONSTOP_ORANGE`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#6](https://github.com/KoreanGRF/KoreanTrainSet/issues/6) |
@@ -46,7 +46,7 @@
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/gyeongchun/361K_VVVF.png?raw=true) | ``361K_VVVF`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/gyeongchun/386K_ITX_CHEONGCHUN.png?raw=true) | ``386K_ITX_CHEONGCHUN`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/incheon_metro_1/INCHEON_METRO_1K_VVVF_1ST.png?raw=true) | ``INCHEON_METRO_1K_VVVF_1ST`` | skyu | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/incheon_metro_1/INCHEON_METRO_1K_VVVF_2ND.png?raw=true) | ``INCHEON_METRO_1K_VVVF_2ND`` | [@telk5093](https://github.com/telk5093)<br />(original: ``INCHEON_METRO_1K_VVVF_1ST`` | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/incheon_metro_1/INCHEON_METRO_1K_VVVF_2ND.png?raw=true) | ``INCHEON_METRO_1K_VVVF_2ND`` | Las | [https://cafe.naver.com/ottd/10466](https://cafe.naver.com/ottd/10466) |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/1K_RHEO_FIRST_1.png?raw=true) | ``1K_RHEO_FIRST_1`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/1K_RHEO_FIRST_2.png?raw=true) | ``1K_RHEO_FIRST_2`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_1/1K_RHEO_MODIFIED_1.png?raw=true) | ``1K_RHEO_MODIFIED_1`` | skyu | |
