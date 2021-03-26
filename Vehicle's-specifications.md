@@ -27,7 +27,7 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | KTX-Sancheon                     | ``KTX2N``           | **305 km/h** | **320 km/h** |      |  8800 kW | **68 t** | 2009 |
 | SRT                              | ``SRT``             | **305 km/h** | **320 km/h** |      |  8800 kW | **68 t** | 2015 |
 | New Diesel Car (NDC)             | ``NDC``             | **120 km/h** | **120 km/h** |   44 |   455 kW |  50 t | 1984 |
-| Nuriro                           | ``NURIRO``          |   150 km/h   |   150 km/h   |   64 |  4000 kW |  55 t | 2010 |
+| Nuriro                           | ``NURIRO``          | **150 km/h** | **165 km/h** |   64 |  4000 kW | Mc: **45 t**<br />T: **37 t** | 2010 |
 | Diesel Hydraulic Car (DHC, PP)   | ``DHC``             | **150 km/h** | **150 km/h** |   22 |  4474 kW | **70 t** | 1987 |
 | ITX-Saemaeul                     | ``ITX_SAEMAEUL``    | **150 km/h** | **165 km/h** |   44 |  6000 kW |  45 t | 2014 |
 | Busan-Gimhae LRT                 | ``BUSANGIMHAE``     |  **70 km/h** |  **80 km/h** |  100 |   500 kW | **23 t** | 2011 |
