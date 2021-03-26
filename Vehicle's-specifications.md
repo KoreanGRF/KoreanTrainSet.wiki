@@ -15,6 +15,7 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | Diesel Electric Car (DEC)        | ``DEC``             | 110 km/h | 110 km/h |   28 |   807 kW |  50 t | 1980 |
 | Express Electric Car (EEC)       | ``EEC``             | 110 km/h | 110 km/h |   56 |  2880 kW |  50 t | 1980 |
 | 7000 Diesel Locomotive           | ``K7000``           | 150 km/h | 150 km/h |      |  2460 kW | 119 t | 1986 |
+| 7x00 Diesel Locomotive           | ``K7x00``           | **150 km/h** | **150 km/h** |      |  2238 kW | 132 t | 1971 |
 | 7600 Diesel Locomotive           | ``K7600``           | 165 km/h | 165 km/h |      |  2602 kW |  20 t | 2014 |
 | 8000 Electronic Locomotive       | ``K8000``           |  90 km/h |  90 km/h |      |  3952 kW | 132 t | 1972 |
 | 8500 Electronic Locomotive       | ``K8500``           | 150 km/h | 150 km/h |      |  6600 kW | 132 t | 2012 |
