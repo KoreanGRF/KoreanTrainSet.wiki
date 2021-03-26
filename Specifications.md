@@ -1,0 +1,53 @@
+| Name | Code | Speed | Capacity | Weight | Introduction |
+|------|------|-------|----------|--------|--------------|
+| Bidulgi passenger car | ``BIDULGI_CAR`` | 110 km/h | 100 |  | 34 t | 1927 |
+| Bidulgi Commuter | ``BIDULGI_CDC`` | 110 km/h | 150 | 261 kW | 37 t | 1961 |
+| Commuter Diesel Car (CDC) | ``CDC`` | 120 km/h | 64 | 800 kW | 50 t | 2010 |
+| Diesel Electric Car (DEC) | ``DEC`` | 110 km/h | 28 | 807 kW | 50 t | 1980 |
+| Express Electric Car (EEC) | ``EEC`` | 110 km/h | 56 | 2880 kW | 50 t | 1980 |
+| 7000 Diesel Locomotive | ``K7000`` | 150 km/h |  | 2460 kW | 119 t | 1986 |
+| 7600 Diesel Locomotive | ``K7600`` | 165 km/h |  | 2602 kW | 20 t | 2014 |
+| 8000 Electronic Locomotive | ``K8000`` | 90 km/h |  | 3952 kW | 132 t | 1972 |
+| 8500 Electronic Locomotive | ``K8500`` | 150 km/h |  | 6600 kW | 132 t | 2012 |
+| 8x00 Electronic Locomotive | ``K8x00`` | 150 km/h |  | 5200 kW | 132 t | 1990 |
+| KTX-EUM | ``EUM`` | 260 km/h | 76 | 8800 kW | 53 t | 2019 |
+| KTX-1 | ``KTX1N`` | 300 km/h |  | 13200 kW | 68 t | 2004 |
+| KTX-Sancheon | ``KTX2N`` | 300 km/h |  | 8800 kW | 68 t | 2009 |
+| SRT | ``SRT`` | 300 km/h |  | 8800 kW | 20 t | 2015 |
+| New Diesel Car (NDC) | ``NDC`` | 130 km/h | 44 | 455 kW | 50 t | 1984 |
+| Nuriro | ``NURIRO`` | 150 km/h | 64 | 4000 kW | 55 t | 2010 |
+| Diesel Hydraulic Car (DHC, PP) | ``DHC`` | 150 km/h | 22 | 4474 kW | 70 t | 1987 |
+| ITX-Saemaeul | ``ITX_SAEMAEUL`` | 150 km/h | 44 | 6000 kW | 45 t | 2014 |
+| Mate 2 | ``MATE2`` | 90 km/h |  | 1074 kW | 113 t | 1943 |
+| Mika 3 | ``MIKA3`` | 90 km/h |  | 726 kW | 113 t | 1927 |
+| Pashi 5 | ``PASHI5`` | 110 km/h |  | 790 kW | 113 t | 1939 |
+| Busan-Gimhae LRT | ``BUSANGIMHAE`` | 70 km/h | 100 | 500 kW | 20 t | 2011 |
+| Busan Line 4 | ``BUSAN_METRO_4`` | 70 km/h | 42 | 1000 kW | 20 t | 2011 |
+| Gimpo Goldline | ``GIMPO_GOLDLINE`` | 80 km/h | 100 | 500 kW | 20 t | 2019 |
+| Incheon Line 2 | ``INCHEON_METRO_2`` | 80 km/h | 100 | 500 kW | 20 t | 2016 |
+| Uijeongbu LRT | ``UIJEONGBU`` | 80 km/h | 80 | 500 kW | 20 t | 2012 |
+| Ui-Sinseol Line | ``UISINSEOL`` | 80 km/h | 80 | 520 kW | 20 t | 2017 |
+| Yongin Everline | ``YONGIN_EVERLINE`` | 80 km/h | 80 | 500 kW | 20 t | 2017 |
+| Incheon Airport Railroad (A'REX) | ``AREX`` | 110 km/h | 100 | 2000 kW | 20 t | 2007 |
+| Busan Line 1 | ``BUSAN_METRO_1`` | 100 km/h | 100 | 2000 kW | 20 t | 1985 |
+| Busan Line 2 | ``BUSAN_METRO_2`` | 100 km/h | 100 | 2000 kW | 20 t | 1999 |
+| Busan Line 3 | ``BUSAN_METRO_3`` | 100 km/h | 100 | 2000 kW | 20 t | 1999 |
+| Daegu Line 1 | ``DAEGU_METRO_1`` | 100 km/h | 100 | 2000 kW | 20 t | 1997 |
+| Daegu Line 2 | ``DAEGU_METRO_2`` | 100 km/h | 100 | 2000 kW | 20 t | 2005 |
+| Daejeon Line 1 | ``DAEJEON_METRO_1`` | 100 km/h | 100 | 2000 kW | 20 t | 2006 |
+| Gwangju Line 1 | ``GWANGJU_METRO_1`` | 100 km/h | 100 | 2000 kW | 20 t | 2004 |
+| Gyeongchun Line | ``GYEONGCHUN`` | 100 km/h | 100 | 2000 kW | 20 t | 2010 |
+| Incheon Line 1 | ``INCHEON_METRO_1`` | 100 km/h | 100 | 2000 kW | 20 t | 1999 |
+| Seoul Line 1, Commuter trains | ``SEOUL_METRO_1`` | 100 km/h | 100 | 2000 kW | 20 t | 1972 |
+| Seoul Line 2 | ``SEOUL_METRO_2`` | 100 km/h | 100 | 2000 kW | 20 t | 1983 |
+| Seoul Line 3 | ``SEOUL_METRO_3`` | 100 km/h | 100 | 2000 kW | 20 t | 1983 |
+| Seoul Line 4 | ``SEOUL_METRO_4`` | 100 km/h | 100 | 2000 kW | 20 t | 1983 |
+| Seoul Line 5~9 | ``SEOUL_METRO_5_9`` | 100 km/h | 100 | 2000 kW | 20 t | 1995 |
+| Shinbundang Line | ``SHINBUNDANG`` | 100 km/h | 100 | 2000 kW | 20 t | 2011 |
+| Suin-Bundang Line | ``SUIN_BUNDANG`` | 100 km/h | 100 | 2000 kW | 20 t | 1993 |
+| Baggage car | ``BAGGAGE_CAR`` | 120 km/h | 35 |  | 17 t | 1950 |
+| Container flat car | ``FLAT_CAR`` |  | 35 |  | 17 t | 1950 |
+| Hopper car | ``HOPPER_CAR`` |  | 35 |  | 17 t | 1950 |
+| Passenger car | ``PASSENGER_WAGON`` |  |  |  | 20 t | 1950 |
+| Stake car | ``STAKE_CAR`` |  | 35 |  | 17 t | 1950 |
+| Tank car | ``TANK_CAR`` |  | 35 |  | 17 t | 1950 |
