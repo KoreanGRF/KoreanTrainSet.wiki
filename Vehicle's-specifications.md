@@ -36,7 +36,8 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | Uijeongbu LRT                    | ``UIJEONGBU``       |  **80 km/h** |  **80 km/h** |   80 |   500 kW | **16 t** | 2012 |
 | Ui-Sinseol Line                  | ``UISINSEOL``       |  **70 km/h** |  **80 km/h** |   80 |   520 kW | **23 t** | 2017 |
 | Yongin Everline                  | ``YONGIN_EVERLINE`` |    80 km/h   |    80 km/h   |   80 |   500 kW | **24 t** | 2017 |
-| Incheon Airport Railroad (A'REX) | ``AREX``            |   110 km/h   |   110 km/h   |  100 |  2000 kW |  20 t | 2007 |
+| Incheon Airport Railroad (A'REX) | ``AREX``            | **110 km/h** | **120 km/h** |  100 |  2000 kW |  20 t | 2007 |
+| A'REX nonstop                    | ``AREX_NONSTOP``    | **110 km/h** | **120 km/h** |  **45** |  2000 kW |  20 t | 2007 |
 | Busan Line 1                     | ``BUSAN_METRO_1``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1985 |
 | Busan Line 2                     | ``BUSAN_METRO_2``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1999 |
 | Busan Line 3                     | ``BUSAN_METRO_3``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1999 |
