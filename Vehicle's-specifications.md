@@ -29,8 +29,8 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | New Diesel Car (NDC)             | ``NDC``             | **120 km/h** | **120 km/h** |   44 |   455 kW |  50 t | 1984 |
 | Nuriro                           | ``NURIRO``          |   150 km/h   |   150 km/h   |   64 |  4000 kW |  55 t | 2010 |
 | Diesel Hydraulic Car (DHC, PP)   | ``DHC``             | **150 km/h** | **150 km/h** |   22 |  4474 kW | **70 t** | 1987 |
-| ITX-Saemaeul                     | ``ITX_SAEMAEUL``    |   150 km/h   |   150 km/h   |   44 |  6000 kW |  45 t | 2014 |
-| Busan-Gimhae LRT                 | ``BUSANGIMHAE``     |    70 km/h   |    70 km/h   |  100 |   500 kW |  20 t | 2011 |
+| ITX-Saemaeul                     | ``ITX_SAEMAEUL``    | **150 km/h** | **165 km/h** |   44 |  6000 kW |  45 t | 2014 |
+| Busan-Gimhae LRT                 | ``BUSANGIMHAE``     |  **70 km/h** |  **80 km/h** |  100 |   500 kW | **47 t** | 2011 |
 | Busan Line 4                     | ``BUSAN_METRO_4``   |    70 km/h   |    70 km/h   |   42 |  1000 kW |  20 t | 2011 |
 | Gimpo Goldline                   | ``GIMPO_GOLDLINE``  |    80 km/h   |    80 km/h   |  100 |   500 kW |  20 t | 2019 |
 | Incheon Line 2                   | ``INCHEON_METRO_2`` |    80 km/h   |    80 km/h   |  100 |   500 kW |  20 t | 2016 |
