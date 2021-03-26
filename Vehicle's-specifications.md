@@ -33,8 +33,8 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | Busan-Gimhae LRT                 | ``BUSANGIMHAE``     |  **70 km/h** |  **80 km/h** |  100 |   500 kW | **23 t** | 2011 |
 | Gimpo Goldline                   | ``GIMPO_GOLDLINE``  |  **80 km/h** |  **90 km/h** |  100 |   500 kW | **23 t** | 2019 |
 | Incheon Line 2                   | ``INCHEON_METRO_2`` |  **80 km/h** |  **90 km/h** |  100 |   500 kW | **32 t** | 2016 |
-| Uijeongbu LRT                    | ``UIJEONGBU``       |    80 km/h   |    80 km/h   |   80 |   500 kW |  20 t | 2012 |
-| Ui-Sinseol Line                  | ``UISINSEOL``       |    80 km/h   |    80 km/h   |   80 |   520 kW |  20 t | 2017 |
+| Uijeongbu LRT                    | ``UIJEONGBU``       |  **80 km/h** |  **80 km/h** |   80 |   500 kW | **16 t** | 2012 |
+| Ui-Sinseol Line                  | ``UISINSEOL``       |  **70 km/h** |  **80 km/h** |   80 |   520 kW | **23 t** | 2017 |
 | Yongin Everline                  | ``YONGIN_EVERLINE`` |    80 km/h   |    80 km/h   |   80 |   500 kW |  20 t | 2017 |
 | Incheon Airport Railroad (A'REX) | ``AREX``            |   110 km/h   |   110 km/h   |  100 |  2000 kW |  20 t | 2007 |
 | Busan Line 1                     | ``BUSAN_METRO_1``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1985 |
