@@ -1,8 +1,11 @@
 To clearify, we collect vehicle's specifications.
 If you want to edit this values, please write a reference link at the 'Edit message' when you edit this page.
 
-| Name                             | Code                | Speed[^1]| Speed (designed)[^2] | Capacity | Power    | Weight | Introduction |
-|----------------------------------|---------------------|----------|----------------------|----------|----------|--------|--------------|
+ * **Speed**: 여객영업속도(Operation speed in real)
+ * **Speed (designed)**: 설계최고속도(Maximum design speed) <= Not updated!
+
+| Name                             | Code                | Speed    | Speed (designed) | Capacity | Power    | Weight | Introduction |
+|----------------------------------|---------------------|----------|------------------|----------|----------|--------|--------------|
 | Mate 2                           | ``MATE2``           |  90 km/h |  90 km/h |      |  1074 kW | 113 t | 1943 |
 | Mika 3                           | ``MIKA3``           |  90 km/h |  90 km/h |      |   726 kW | 113 t | 1927 |
 | Pashi 5                          | ``PASHI5``          | 110 km/h | 110 km/h |      |   790 kW | 113 t | 1939 |
