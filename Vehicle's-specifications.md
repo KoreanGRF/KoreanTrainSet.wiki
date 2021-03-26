@@ -30,10 +30,9 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | Nuriro                           | ``NURIRO``          |   150 km/h   |   150 km/h   |   64 |  4000 kW |  55 t | 2010 |
 | Diesel Hydraulic Car (DHC, PP)   | ``DHC``             | **150 km/h** | **150 km/h** |   22 |  4474 kW | **70 t** | 1987 |
 | ITX-Saemaeul                     | ``ITX_SAEMAEUL``    | **150 km/h** | **165 km/h** |   44 |  6000 kW |  45 t | 2014 |
-| Busan-Gimhae LRT                 | ``BUSANGIMHAE``     |  **70 km/h** |  **80 km/h** |  100 |   500 kW | **47 t** | 2011 |
-| Busan Line 4                     | ``BUSAN_METRO_4``   |    70 km/h   |    70 km/h   |   42 |  1000 kW |  20 t | 2011 |
-| Gimpo Goldline                   | ``GIMPO_GOLDLINE``  |    80 km/h   |    80 km/h   |  100 |   500 kW |  20 t | 2019 |
-| Incheon Line 2                   | ``INCHEON_METRO_2`` |    80 km/h   |    80 km/h   |  100 |   500 kW |  20 t | 2016 |
+| Busan-Gimhae LRT                 | ``BUSANGIMHAE``     |  **70 km/h** |  **80 km/h** |  100 |   500 kW | **23 t** | 2011 |
+| Gimpo Goldline                   | ``GIMPO_GOLDLINE``  |  **80 km/h** |  **90 km/h** |  100 |   500 kW | **23 t** | 2019 |
+| Incheon Line 2                   | ``INCHEON_METRO_2`` |  **80 km/h** |  **90 km/h** |  100 |   500 kW | **32 t** | 2016 |
 | Uijeongbu LRT                    | ``UIJEONGBU``       |    80 km/h   |    80 km/h   |   80 |   500 kW |  20 t | 2012 |
 | Ui-Sinseol Line                  | ``UISINSEOL``       |    80 km/h   |    80 km/h   |   80 |   520 kW |  20 t | 2017 |
 | Yongin Everline                  | ``YONGIN_EVERLINE`` |    80 km/h   |    80 km/h   |   80 |   500 kW |  20 t | 2017 |
@@ -41,6 +40,7 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | Busan Line 1                     | ``BUSAN_METRO_1``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1985 |
 | Busan Line 2                     | ``BUSAN_METRO_2``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1999 |
 | Busan Line 3                     | ``BUSAN_METRO_3``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1999 |
+| Busan Line 4                     | ``BUSAN_METRO_4``   |  **60 km/h** |  **70 km/h** |   42 |  1000 kW | **12 t**| 2011 |
 | Daegu Line 1                     | ``DAEGU_METRO_1``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1997 |
 | Daegu Line 2                     | ``DAEGU_METRO_2``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 2005 |
 | Daejeon Line 1                   | ``DAEJEON_METRO_1`` |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 2006 |
