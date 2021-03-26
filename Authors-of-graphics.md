@@ -21,7 +21,7 @@
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/locomotive/KTX/SRT.png?raw=true) | ``SRT`` | Las | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/locomotive/nuriro/NURIRO.png?raw=true) | ``NURIRO`` | [@telk5093](https://github.com/telk5093)<br />(original: ``ITX_CHEONGCHUN``) | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/locomotive/saemaeul/DHC.png?raw=true) | ``DHC`` | skyu<br />modified by [@telk5093](https://github.com/telk5093) | modified: [#34](https://github.com/KoreanGRF/KoreanTrainSet/issues/34) |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/locomotive/saemaeul/ITX-saemaeul.png?raw=true) | ``ITX-saemaeul`` | | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/locomotive/saemaeul/ITX-saemaeul.png?raw=true) | ``ITX-saemaeul`` | Las | [https://cafe.naver.com/ottd/7468](https://cafe.naver.com/ottd/7468) |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/busangimhae/BUSANGIMHAE.png?raw=true) | ``BUSANGIMHAE`` | Las? | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/LRT/busan_metro_4/BUSAN_4K.png?raw=true) | ``BUSAN_4K`` | 초저항 | |
 |  | ``KR_LIGHTRAIL`` | 초저항 | |
