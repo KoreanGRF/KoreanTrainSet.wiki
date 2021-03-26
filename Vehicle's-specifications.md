@@ -24,8 +24,8 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | 8500 Electronic Locomotive       | ``K8500``           | **150 km/h** | **165 km/h** |      |  6600 kW | **132 t** | 2012 |
 | KTX-EUM                          | ``EUM``             | **260 km/h** | **286 km/h** |   76 |  8800 kW | **60 t** | 2019 |
 | KTX-1                            | ``KTX1N``           | **305 km/h** | **320 km/h** |      | 13200 kW | **68 t** | 2004 |
-| KTX-Sancheon                     | ``KTX2N``           | **305 km/h** | **320 km/h** |      |  8800 kW | **66 t** | 2009 |
-| SRT                              | ``SRT``             | **305 km/h** | **320 km/h** |      |  8800 kW |  20 t | 2015 |
+| KTX-Sancheon                     | ``KTX2N``           | **305 km/h** | **320 km/h** |      |  8800 kW | **68 t** | 2009 |
+| SRT                              | ``SRT``             | **305 km/h** | **320 km/h** |      |  8800 kW | **68 t** | 2015 |
 | New Diesel Car (NDC)             | ``NDC``             | **120 km/h** | **120 km/h** |   44 |   455 kW |  50 t | 1984 |
 | Nuriro                           | ``NURIRO``          |   150 km/h   |   150 km/h   |   64 |  4000 kW |  55 t | 2010 |
 | Diesel Hydraulic Car (DHC, PP)   | ``DHC``             | **150 km/h** | **150 km/h** |   22 |  4474 kW | **70 t** | 1987 |
@@ -35,7 +35,7 @@ If you want to edit this values, please write a reference link at the 'Edit mess
 | Incheon Line 2                   | ``INCHEON_METRO_2`` |  **80 km/h** |  **90 km/h** |  100 |   500 kW | **32 t** | 2016 |
 | Uijeongbu LRT                    | ``UIJEONGBU``       |  **80 km/h** |  **80 km/h** |   80 |   500 kW | **16 t** | 2012 |
 | Ui-Sinseol Line                  | ``UISINSEOL``       |  **70 km/h** |  **80 km/h** |   80 |   520 kW | **23 t** | 2017 |
-| Yongin Everline                  | ``YONGIN_EVERLINE`` |    80 km/h   |    80 km/h   |   80 |   500 kW |  20 t | 2017 |
+| Yongin Everline                  | ``YONGIN_EVERLINE`` |    80 km/h   |    80 km/h   |   80 |   500 kW | **24 t** | 2017 |
 | Incheon Airport Railroad (A'REX) | ``AREX``            |   110 km/h   |   110 km/h   |  100 |  2000 kW |  20 t | 2007 |
 | Busan Line 1                     | ``BUSAN_METRO_1``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1985 |
 | Busan Line 2                     | ``BUSAN_METRO_2``   |   100 km/h   |   100 km/h   |  100 |  2000 kW |  20 t | 1999 |
