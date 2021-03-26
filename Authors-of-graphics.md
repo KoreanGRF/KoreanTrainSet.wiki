@@ -87,7 +87,7 @@
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_4/341K_VVVF_2ND_2.png?raw=true) | ``341K_VVVF_2ND_2`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_4/LINE_4_2019.png?raw=true) | ``LINE_4_2019`` | [@kiwitreekor](https://github.com/kiwitreekor) | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_4/SMETRO_4K_VVVF_3RD.png?raw=true) | ``SMETRO_4K_VVVF_3RD`` | [@kiwitreekor](https://github.com/kiwitreekor) | [#12](https://github.com/KoreanGRF/KoreanTrainSet/issues/12) |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_5_9/SMETRO_5K_1ST_2ND.png?raw=true) | ``SMETRO_5K_1ST_2ND`` | | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_5_9/SMETRO_5K_1ST_2ND.png?raw=true) | ``SMETRO_5K_1ST_2ND`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_5_9/SMETRO_5K_3RD.png?raw=true) | ``SMETRO_5K_3RD`` | Maybe [@telk5093](https://github.com/telk5093)<br>(original: skyu, modified by from Line 5) |  |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_5_9/SMETRO_5K_4TH.png?raw=true) | ``SMETRO_5K_4TH`` | [@kimgas](https://github.com/kimgas) | [#41](https://github.com/KoreanGRF/KoreanTrainSet/issues/41) |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/seoul_metro_5_9/SMETRO_6K_1ST.png?raw=true) | ``SMETRO_6K_1ST`` | skyu | |
@@ -99,12 +99,12 @@
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/shinbundang/D00.png?raw=true) | ``D00`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/suin_bundang/351K_VVVF_1ST.png?raw=true) | ``351K_VVVF_1ST`` | skyu | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/suin_bundang/351K_VVVF_2ND.png?raw=true) | ``351K_VVVF_2ND`` | skyu | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/suin_bundang/351K_VVVF_3RD.png?raw=true) | ``351K_VVVF_3RD`` | | |
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/misc/simple_waypoint.png?raw=true) | ``simple_waypoint`` |  | modified from OpenGFX |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/metro/suin_bundang/351K_VVVF_3RD.png?raw=true) | ``351K_VVVF_3RD`` | skyu | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/misc/simple_waypoint.png?raw=true) | ``simple_waypoint`` | Modified by [@telk5093](https://github.com/telk5093) | modified from OpenGFX |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/object/object.png?raw=true) | ``KR_BUFFER`` | [@telk5093](https://github.com/telk5093) | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/baggage_car/BAGGAGE_CAR.png?raw=true) | ``BAGGAGE_CAR`` | 오픈기차 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/baggage_car/BIDULGI.png?raw=true) | ``BIDULGI`` (Baggage_car |[@troy7737](https://github.com/troy7737) | [#40](https://github.com/KoreanGRF/KoreanTrainSet/issues/40)|
-| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/mugunghwa_car/MUGUNGHWA_CAR.png?raw=true) | ``MUGUNGHWA_CAR`` | | |
+| ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/mugunghwa_car/MUGUNGHWA_CAR.png?raw=true) | ``MUGUNGHWA_CAR`` | skyu? | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/tongil_car/TONGIL_CAR.png?raw=true) | ``TONGIL_CAR`` | 오픈기차 | |
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/bidulgi_car/BIDULGI_CAR.png?raw=true) | ``BIDULGI_CAR`` |[@troy7737](https://github.com/troy7737) | [#40](https://github.com/KoreanGRF/KoreanTrainSet/issues/40)|
 | ![img](https://github.com/KoreanGRF/KoreanTrainSet/blob/master/src/wagon/cafe_car/CAFE_CAR.png?raw=true) | ``CAFE_CAR`` | | |
