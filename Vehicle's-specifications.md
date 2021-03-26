@@ -1,3 +1,6 @@
+To clearify, we collect vehicle's specifications.
+If you want to edit this values, please write a reference link at the 'Edit message' when you edit this page.
+
 | Name | Code | Speed | Capacity | Weight | Introduction |
 |------|------|-------|----------|--------|--------------|
 | Bidulgi passenger car | ``BIDULGI_CAR`` | 110 km/h | 100 |  | 34 t | 1927 |
