@@ -1,8 +1,17 @@
-To clearify, we collect vehicle's specifications.
-If you want to edit this values, please write a reference link at the 'Edit message' when you edit this page.
+사실관계를 명확하게 하기 위해서 차량의 제원을 모아두고 있습니다.  
+To clearify the facts, we collect vehicle's specifications.
 
- * **Speed**: 여객영업속도(Operation speed in real)
- * **Speed (designed)**: 설계최고속도(Maximum design speed) <= Not updated!
+실제 제원 값을 확인하고 이 페이지를 수정하실 때 'Edit message'에 **반드시** 근거 링크를 적어주시기 바랍니다.  
+When you confirm some values(speed, weight, etc.) and edit this page, you **MUST** write a reference link at the 'Edit message' when you edit this page.
+
+
+ * Speed: 여객영업속도(Operation speed in real)
+ * Speed (designed): 설계최고속도(Maximum design speed)
+ * **굵은 글씨**는 확인된 값입니다  
+   **Bolded values** are confirmed
+ * *기울인 이름*으로 된 차량은 이 NewGRF 세트에는 없지만, 나중에 사용하기 위해서이거나 단지 기록해두기 위함입니다.  
+   *Names with italic* are not implemented in Korean Train Set, but written here for future use or just references
+
 
 | Name                             | Code                | Speed        | Speed (designed) | Capacity | Power    | Weight | Introduction |
 |----------------------------------|---------------------|--------------|------------------|----------|----------|--------|--------------|
