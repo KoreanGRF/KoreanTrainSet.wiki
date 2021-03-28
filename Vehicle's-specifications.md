@@ -20,7 +20,7 @@ When you confirm some values(speed, weight, etc.) and edit this page, you **MUST
 | Mate 2                           | ``MATE2``           |    90 km/h   |    90 km/h   |      | **1074 kW** | **113 t** | **1943** |
 | Bidulgi passenger car            | ``BIDULGI_CAR``     |   110 km/h   |   110 km/h   |  100 |          |  34 t | 1927 |
 | Bidulgi Commuter                 | ``BIDULGI_CDC``     |   110 km/h   |   110 km/h   |  150 |   261 kW |  37 t | 1961 |
-| Commuter Diesel Car (CDC)        | ``CDC``             | **120 km/h** | **120 km/h** |   64 |   800 kW | **50 t** | 2010 |
+| Commuter Diesel Car (CDC)        | ``CDC``             | **120 km/h** | **120 km/h** |   64 |   800 kW | **50 t** | **1996** |
 | Diesel Electric Car (DEC)        | ``DEC``             | **110 km/h** | **110 km/h** |   28 | **807 kW** | **43 t** | 1980 |
 | Express Electric Car (EEC)       | ``EEC``             | **110 km/h** |   110 km/h   |   56 |  2880 kW |  50 t | 1980 |
 | 7000 Diesel Locomotive           | ``K7000``           |   150 km/h   |   150 km/h   |      |  2460 kW | 119 t | 1986 |
