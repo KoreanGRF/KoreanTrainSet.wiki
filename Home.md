@@ -11,7 +11,7 @@
  * [@kiwitreekor](https://github.com/kiwitreekor) - Graphics
  * [@troy7737](https://github.com/troy7737) - Graphics
  * [@kimgas](https://github.com/kimgas)
- * [@ChuoSpecialRapid201] - Graphics
+ * [@ChuoSpecialRapid201](https://github.com/ChuoSpecialRapid201) - Graphics
 
 ## Translators
  * Spanish (SilverSurferZzZ)
