@@ -2,4 +2,4 @@
 
 Each sprites must be positioned at  
   * 0~70px for purchase image
-  * 80, 100, 130, 170, 200, 220, 250, 300px for each 8 directions of vehicle
+  * 80, 100, 130, 170, 200, 220, 250, 290px for each 8 directions of vehicle
