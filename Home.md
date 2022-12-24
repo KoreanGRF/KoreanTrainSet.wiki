@@ -17,3 +17,4 @@
  * [@kimgas](https://github.com/kimgas) - Graphics
  * [@ChuoSpecialRapid201](https://github.com/ChuoSpecialRapid201) - Graphics
  * [@EightonEight](https://github.com/EightonEight) - Graphic edits
+ * [@JukjeonWani](https://github.com/JukjeonWani) - Graphic edits
