@@ -13,7 +13,7 @@
  * 초저항(Chojeohang) (yunggu7410@naver.com) - Graphics for Busan Line 4 tracks and vehicles
  * 오픈기차(OPENTTD-gun) (gks3900@naver.com) - Graphics
  * [@kiwitreekor](https://github.com/kiwitreekor) - Graphics
- * [@troy7737](https://github.com/troy7737) - Graphics
+ * [@SerpensNebula](https://github.com/SerpensNebula) - Graphics
  * [@kimgas](https://github.com/kimgas) - Graphics
  * [@ChuoSpecialRapid201](https://github.com/ChuoSpecialRapid201) - Graphics
  * [@EightonEight](https://github.com/EightonEight) - Graphic edits
