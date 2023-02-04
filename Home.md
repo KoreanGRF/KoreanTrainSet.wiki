@@ -18,3 +18,4 @@
  * [@ChuoSpecialRapid201](https://github.com/ChuoSpecialRapid201) - Graphics
  * [@EightonEight](https://github.com/EightonEight) - Graphic edits
  * [@JukjeonWani](https://github.com/JukjeonWani) - Graphic edits
+ * [@Coconut](https://github.com/CoconutKR) - Graphic edits
