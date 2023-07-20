@@ -7,6 +7,7 @@
 ## For contributors
 ### Code
 **[Vehicle specifications](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Vehicle-specifications)**<br>
+**[Refittable cargo types](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Refittable-cargo-types)**<br>
 
 ### Design
 **[Standard of graphic sprite's positions](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Standard-of-graphic-sprite's-positions)**<br>
