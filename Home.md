@@ -3,11 +3,11 @@
 
 # Contributors
 ## Code
- * TELK (telk5093@gmail.com / http://telk.kr)
+ * [@telk5093](https://github.com/telk5093) (telk5093@gmail.com / http://telk.kr)
  * [@EightonEight](https://github.com/EightonEight)
 
 ## Graphic
- * TELK
+ * [@telk5093](https://github.com/telk5093)
  * skyu (skyu2947@gmail.com)
  * 라스(Las) (wlq10000@naver.com)
  * 작가(Jakga) (angryphw@naver.com)
