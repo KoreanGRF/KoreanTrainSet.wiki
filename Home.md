@@ -2,11 +2,11 @@
 **Korean Train Set** is a NewGRF for [OpenTTD](http://www.openttd.org), which adds various South Korea's trains.
 
 # Contributors
-## Coder
+## Code
  * TELK (telk5093@gmail.com / http://telk.kr)
  * [@EightonEight](https://github.com/EightonEight)
 
-## Designers
+## Graphic
  * TELK
  * skyu (skyu2947@gmail.com)
  * 라스(Las) (wlq10000@naver.com)
