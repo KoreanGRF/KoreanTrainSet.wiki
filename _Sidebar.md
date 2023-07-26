@@ -10,7 +10,6 @@
 **[Refittable cargo types](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Refittable-cargo-types)**<br>
 
 ### Graphic
-**[Standard of graphic sprite's positions](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Standard-of-graphic-sprite's-positions)**<br>
 **[Standard vehicle size](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Standard-vehicle-size)**<br>
 <br>
 
