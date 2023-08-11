@@ -1,4 +1,4 @@
-This page shows that who is the author of graphic sprites of each vehicles, especially when not using version controlling via git.  
+This page shows that who is the author of graphic sprites of each vehicles, especially when we didn't used the version controlling via git.  
 There's no need to add or edit this page for current since git stores every author's information unless there is no information in the table below.  
 This page is based on Korean Train Set 2.5.1+ ([039487c](https://github.com/KoreanGRF/KoreanTrainSet/commit/039487c45494e07ed37385db1a136272a4b5c7c7))
 
