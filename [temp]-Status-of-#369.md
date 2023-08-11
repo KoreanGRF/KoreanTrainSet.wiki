@@ -46,9 +46,9 @@
 - [ ] seoul_metro_2
 - [ ] seoul_metro_3
 - [ ] seoul_metro_4
-- [ ] seoul_metro_5_9
+- [x] seoul_metro_5_9
 - [x] shinbundang
-- [ ] suin_bundang
+- [x] suin_bundang
 
 ### narrow
 - [ ] boxcar
