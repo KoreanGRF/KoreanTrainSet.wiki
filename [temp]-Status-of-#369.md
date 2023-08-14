@@ -44,7 +44,7 @@
 - [x] seohae
 - [ ] seoul_metro_1
 - [ ] seoul_metro_2
-- [ ] seoul_metro_3
+- [x] seoul_metro_3
 - [x] seoul_metro_4
 - [x] seoul_metro_5_9
 - [x] shinbundang
