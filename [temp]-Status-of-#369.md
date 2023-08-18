@@ -1,4 +1,4 @@
-이 문서는 차량 스프라이트를 [새 크로마키 규격](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Standard-vehicle-size)에 맞게 수정할 때, 기여자 간 중복 작업을 피하기 위해 작업 현황을 적은 문서입니다. 
+이 문서는 차량 스프라이트를 [새 크로마키 규격](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Standard-vehicle-size)에 맞게 수정할 때, 기여자 간 중복 작업을 피하기 위해 임시로 작업 현황을 작성한 문서입니다. 
 
 기여자가 스프라이트를 수정한 뒤 직접 작업 현황을 공유할 수 있도록 부득이하게 위키 문서로 작성한 것임을 알립니다.
 
@@ -39,7 +39,7 @@
 - [ ] yongin_everline
 
 ### metro
-* **전체 스프라이트 작업 중**(@EightonEight, PR 예정)
+- **전체 스프라이트 작업 중**(@EightonEight, PR 예정)
 - [x] arex
 - [x] busan_metro_1
 - [x] busan_metro_2
