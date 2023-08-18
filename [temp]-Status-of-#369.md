@@ -15,6 +15,7 @@
 - [ ] NDC
 - [ ] nuriro
 - [ ] saemaeul - 전체적인 개선 필요
+   - 카페 객차 교정시 DHC, 새마을호 객차 등 동시 교정 필요함
 - [ ] steam
 
 ### LRT
