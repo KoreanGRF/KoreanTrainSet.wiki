@@ -70,7 +70,7 @@
 
 ### wagon
 - [ ] baggage_car
-- [ ] bidulgi_car
+- [ ] bidulgi_car - **작업 중**(@SerpensNebula, #432)
 - [ ] box_car - 수정 필요
 - [x] bulk_cement_car
 - [ ] cafe_car - 새마을호 수정 필요
@@ -78,13 +78,13 @@
 - [ ] generator_car
 - [ ] hopper_car - 수정 필요
 - [ ] mail_car
-- [ ] mugunghwa_car - 격하형 객차 수정 필요
+- [ ] mugunghwa_car - **작업 중**(@SerpensNebula, #430)
 - [ ] passenger_wagon
-- [ ] saemaeul_car - 수정 필요
+- [ ] saemaeul_car - **작업 중**(@SerpensNebula, #429)
 - [x] sleeping_car 
 - [x] stake_car 
 - [x] tank_car
-- [ ] tongil_car
+- [ ] tongil_car - **작업 중**(@SerpensNebula, #431)
 
 ---
 ### Issues
