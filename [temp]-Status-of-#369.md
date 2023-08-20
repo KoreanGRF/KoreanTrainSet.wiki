@@ -3,7 +3,7 @@
 기여자가 스프라이트를 수정한 뒤 직접 작업 현황을 공유할 수 있도록 부득이하게 위키 문서로 작성한 것임을 알립니다.
 
 ### locomotive
-- [ ] bidulgi
+- [ ] bidulgi - 작업 중(@SerpensNebula, #432)
 - [ ] CDC - 수정 필요
 - [ ] DEC
 - [ ] ecobee
