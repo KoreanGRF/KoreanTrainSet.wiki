@@ -2,14 +2,14 @@
 
 기여자가 스프라이트를 수정한 뒤 직접 작업 현황을 공유할 수 있도록 부득이하게 위키 문서로 작성한 것임을 알립니다.
 
-### locomotive
+## locomotive
 - [x] bidulgi (#432)
 - [ ] CDC (#434) - **WIP**
 - [ ] DEC
 - [ ] ecobee
 - [ ] EEC
 - [x] EMU
-- [ ] K2x00 - 수정 필요
+- [ ] K2x00 - 새 크로마키 규격으로 변경할 때 스프라이트 수정이 필요함(이하 수정 필요)
 - [ ] K4x00
 - [ ] K6x00
 - [ ] K7x00
@@ -27,7 +27,7 @@
    * 작업 시 DHC, 새마을호 객차(+ 카페객차), 무궁화호 격하 유선형 객차 등 같은 형상의 차량 스프라이트 모두 교정
 - [ ] steam
 
-### LRT
+## LRT
 - [ ] busan_metro_4 - 수정 필요
 - [ ] busangimhae
 - [ ] daegu_metro_3
@@ -38,8 +38,8 @@
 - [ ] uisinseol
 - [ ] yongin_everline
 
-### metro
-- **전체 스프라이트 작업 중, PR예정**
+## metro
+- **전체 스프라이트 작업 중**
 - [x] arex
 - [x] busan_metro_1
 - [x] busan_metro_2
@@ -61,14 +61,14 @@
 - [x] shinbundang
 - [x] suin_bundang
 
-### narrow
+## narrow
 - [ ] boxcar
 - [ ] hokey7
 - [ ] hoppercar
 - [ ] narrow_diesel_car
 - [ ] wagon
 
-### wagon
+## wagon
 - baggage_car - #389로 대체
 - [x] bidulgi_car (#432)
 - [ ] box_car - 수정 필요
@@ -94,7 +94,7 @@
 - [x] tongil_car (#431)
 
 ---
-### Issues
+## Issues
 - [ ] 차장차 (#224) - 수정 필요
 - [x] 침식차 (더미데이터, #278)
 - [x] 탱크 컨테이너 평판화차 (#346)
