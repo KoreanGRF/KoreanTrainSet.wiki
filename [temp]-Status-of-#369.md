@@ -3,8 +3,8 @@
 기여자가 스프라이트를 수정한 뒤 직접 작업 현황을 공유할 수 있도록 부득이하게 위키 문서로 작성한 것임을 알립니다.
 
 ### locomotive
-- [ ] bidulgi - 작업 중(@SerpensNebula, #432)
-- [ ] CDC - 수정 필요
+- [x] bidulgi (#432)
+- [ ] CDC (#434) - **WIP**
 - [ ] DEC
 - [ ] ecobee
 - [ ] EEC
@@ -15,9 +15,9 @@
 - [ ] K7x00
 - [ ] K8x00
 - [ ] K5000
-- KTX - 수정 필요(기관차)
+- KTX - 기관차 수정 필요
   * [ ] EUM
-  * [ ] KTX1N - **작업 중**(@SerpensNebula, #427)
+  * [x] KTX1N (#427)
   * [ ] KTX2N
   * [ ] KTX2N_PYEONGCHANG
   * [ ] SRT
@@ -39,7 +39,7 @@
 - [ ] yongin_everline
 
 ### metro
-- **전체 스프라이트 작업 중**(@EightonEight, PR 예정)
+- **전체 스프라이트 작업 중, PR예정**
 - [x] arex
 - [x] busan_metro_1
 - [x] busan_metro_2
@@ -69,22 +69,29 @@
 - [ ] wagon
 
 ### wagon
-- [ ] baggage_car
-- [ ] bidulgi_car - **작업 중**(@SerpensNebula, #432)
+- baggage_car - #389로 대체
+- [x] bidulgi_car (#432)
 - [ ] box_car - 수정 필요
 - [x] bulk_cement_car
-- [ ] cafe_car - 새마을호 수정 필요
+- [ ] cafe_car (#435) - **WIP**
 - [x] flat_car
 - [ ] generator_car
 - [ ] hopper_car - 수정 필요
 - [ ] mail_car
-- [ ] mugunghwa_car - **작업 중**(@SerpensNebula, #430)
+- mugunghwa_car
+  * [ ] A-train
+  * [ ] G-train
+  * [ ] HAERANG
+  * [x] MUGUNGHWA_CAR (#430)
+  * [ ] S-train
 - [ ] passenger_wagon
-- [ ] saemaeul_car - **작업 중**(@SerpensNebula, #429)
+- saemaeul_car
+  * [x] KWANKWANG_CAR (#433)
+  * [x] SAEMAEUL_CAR (#429)
 - [x] sleeping_car 
 - [x] stake_car 
 - [x] tank_car
-- [ ] tongil_car - **작업 중**(@SerpensNebula, #431)
+- [x] tongil_car (#431)
 
 ---
 ### Issues
@@ -96,5 +103,5 @@
 - [x] 무궁화호 구도색 카페객차 (#367)
 - [x] 공항철도 4차분 (#374)
 - [x] 서교공 4호선 5차분 (#382)
-- [ ] 소화물차 개선 (#389)
+- [x] 소화물차 개선 (#389)
 - [x] 대구권 광역철도 (#415)
