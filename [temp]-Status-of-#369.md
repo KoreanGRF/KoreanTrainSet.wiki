@@ -54,7 +54,7 @@
 - [x] metropolitan
 - [x] seohae
 - [ ] seoul_metro_1
-- [ ] seoul_metro_2
+- [x] seoul_metro_2
 - [x] seoul_metro_3
 - [x] seoul_metro_4
 - [x] seoul_metro_5_9
@@ -70,7 +70,7 @@
 
 ## wagon
 - baggage_car - #389로 대체
-- [x] bidulgi_car (#432)
+- [x] bidulgi_car (#432, #436)
 - [ ] box_car - 수정 필요
 - [x] bulk_cement_car
 - [ ] cafe_car (#435) - **WIP**
@@ -91,7 +91,7 @@
 - [x] sleeping_car 
 - [x] stake_car 
 - [x] tank_car
-- [x] tongil_car (#431)
+- [x] tongil_car (#431, #436)
 
 ---
 ## Issues
