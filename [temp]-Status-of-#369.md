@@ -8,7 +8,6 @@
 - [ ] DEC
 - [ ] ecobee
 - [ ] EEC
-- [x] EMU
 - [ ] K2x00 - 새 크로마키 규격으로 변경할 때 스프라이트 수정이 필요함(이하 수정 필요)
 - [ ] K4x00
 - [ ] K6x00
@@ -17,10 +16,11 @@
 - [ ] K5000
 - KTX - 기관차 수정 필요
   * [ ] EUM
-  * [x] KTX1N (#427)
+  * [x] KTX1N (#427, #437)
   * [ ] KTX2N
   * [ ] KTX2N_PYEONGCHANG
   * [ ] SRT
+- [x] MAUM
 - [ ] NDC
 - [ ] nuriro
 - [ ] saemaeul - 전체적인 개선 필요
@@ -69,7 +69,7 @@
 - [ ] wagon
 
 ## wagon
-- baggage_car - #389로 대체
+- [x] baggage_car (#389)
 - [x] bidulgi_car (#432, #436)
 - [ ] box_car - 수정 필요
 - [x] bulk_cement_car
@@ -104,5 +104,4 @@
 - [x] 무궁화호 구도색 카페객차 (#367)
 - [x] 공항철도 4차분 (#374)
 - [x] 서교공 4호선 5차분 (#382)
-- [x] 소화물차 개선 (#389)
 - [x] 대구권 광역철도 (#415)
