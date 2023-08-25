@@ -5,12 +5,12 @@ It should be follow this standard sprite size below for new vehicles from June, 
 ![Vehicle Size](https://github.com/KoreanGRF/KoreanTrainSet/assets/10726524/5c04abb3-6e23-4b79-bc22-88fd17754405)  
   
 ### Standard template for long-nose head/tail car
-만약 차량의 전/후두부가 긴 경우 (a.k.a. 주둥이), 아래의 규격을 사용할 수 있습니다. 하지만 가능하다면 표준 규격을 사용하십시오.  
+차량의 전/후두부가 긴 경우 (a.k.a. 주둥이), 아래의 규격을 사용할 수 있습니다. 하지만 가능하다면 표준 규격을 사용하십시오.  
 If a vehicle has a long head/tails (a.k.a. long-nose), you may use the size below. But use the standard size as much as possible.  
 ![Vehicle Size (long)](https://user-images.githubusercontent.com/77984422/255842378-6faa1b70-cf00-44af-a4d0-5737566cb50a.png)  
   
 ### Positions of tail car
-동차의 후미 차량 스프라이트는 `dual_head: 1`이 적용되어 자동으로 뒤집히므로, 전두부와 같은 방향을 바라보도록 제작되어야 합니다.  
+동차의 후두부 차량 스프라이트는 `dual_head: 1`이 적용되어 자동으로 뒤집히므로, 전두부와 같은 방향을 바라보도록 제작되어야 합니다.  
 단, 위치는 반대 방향의 상태를 유지해야 합니다.  
 The tail car sprite of multiple-unit train will automatically flip with `dual_head: 1` and should be designed to face the same direction as the head car.  
 However, the position must remain in the opposite direction.  
