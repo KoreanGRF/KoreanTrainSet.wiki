@@ -11,6 +11,7 @@
 
 ### Graphic
 **[Standard vehicle size](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Standard-vehicle-size)**<br>
+**[Sprite asset library](https://github.com/KoreanGRF/KoreanTrainSet/wiki/Sprite-asset-library)**<br>
 <br>
 
 ## Links
