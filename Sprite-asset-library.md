@@ -16,10 +16,10 @@ Saemaeul pax. cars window
 ![saemaeul_window](https://user-images.githubusercontent.com/75788864/261851572-95856286-9dec-4d91-a26b-3242b6e99e06.png)  
   
 ## Bogie
-Bo'Bo' / 2'2'  
+Bo'Bo' / 2'2' (length: 8, 8+)  
 ![bogie-2](https://github.com/KoreanGRF/KoreanTrainSet/assets/77984422/cbd57ec9-2ecb-46cd-a55b-e3241a8fffaa)  
   
-Co'Co' / 3'3'  
+Co'Co' / 3'3' (length: 8)  
 ![bogie-3](https://github.com/KoreanGRF/KoreanTrainSet/assets/77984422/f2763f7b-728e-45c2-8d40-c3a8b90c0f89)  
 
 ## Livery palette, etc
