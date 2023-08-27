@@ -39,7 +39,7 @@
 - [ ] yongin_everline
 
 ## metro
-- **전체 스프라이트 작업 중**
+- **일괄 PR 예정**
 - [x] arex
 - [x] busan_metro_1
 - [x] busan_metro_2
@@ -53,7 +53,7 @@
 - [x] incheon_metro_1
 - [x] metropolitan
 - [x] seohae
-- [ ] seoul_metro_1
+- [x] seoul_metro_1
 - [x] seoul_metro_2
 - [x] seoul_metro_3
 - [x] seoul_metro_4
