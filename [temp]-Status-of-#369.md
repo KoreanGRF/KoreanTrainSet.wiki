@@ -47,6 +47,7 @@
 - [x] daegu_metro_1
 - [x] daegu_metro_2
 - [x] daejeon_metro_1
+- [x] donghae
 - [x] gwangju_metro_1
 - [x] gyeongchun
 - [x] incheon_metro_1
