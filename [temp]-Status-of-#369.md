@@ -39,27 +39,7 @@
 - [ ] yongin_everline
 
 ## metro
-- **일괄 PR 예정**
-- [x] arex
-- [x] busan_metro_1
-- [x] busan_metro_2
-- [x] busan_metro_3
-- [x] daegu_metro_1
-- [x] daegu_metro_2
-- [x] daejeon_metro_1
-- [x] donghae
-- [x] gwangju_metro_1
-- [x] gyeongchun
-- [x] incheon_metro_1
-- [x] metropolitan
-- [x] seohae
-- [x] seoul_metro_1
-- [x] seoul_metro_2
-- [x] seoul_metro_3
-- [x] seoul_metro_4
-- [x] seoul_metro_5_9
-- [x] shinbundang
-- [x] suin_bundang
+- [x] 전체 스프라이트 (#441)
 
 ## narrow
 - [ ] boxcar
