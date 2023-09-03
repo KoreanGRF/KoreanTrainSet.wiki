@@ -28,6 +28,7 @@
 - [x] steam (#445)
 
 ## LRT
+* 전체 스프라이트 (작업 예정)
 - [ ] busan_metro_4 - 수정 필요
 - [ ] busangimhae
 - [ ] daegu_metro_3
