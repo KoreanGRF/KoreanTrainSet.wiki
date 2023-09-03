@@ -4,7 +4,7 @@
 
 ## locomotive
 - [x] bidulgi (#432)
-- [ ] CDC (#434) - **WIP**
+- [x] CDC (#434)
 - [ ] DEC
 - [ ] ecobee
 - [ ] EEC
@@ -25,7 +25,7 @@
 - [ ] nuriro
 - [ ] saemaeul - 전체적인 개선 필요
    * 작업 시 DHC, 새마을호 객차(+ 카페객차), 무궁화호 격하 유선형 객차 등 같은 형상의 차량 스프라이트 모두 교정
-- [ ] steam
+- [x] steam (#445)
 
 ## LRT
 - [ ] busan_metro_4 - 수정 필요
@@ -53,7 +53,7 @@
 - [x] bidulgi_car (#432, #436)
 - [ ] box_car - 수정 필요
 - [x] bulk_cement_car
-- [ ] cafe_car (#435) - **WIP**
+- [x] cafe_car (#435)
 - [x] flat_car
 - [ ] generator_car
 - [ ] hopper_car - 수정 필요
@@ -75,9 +75,11 @@
 
 ---
 ## Issues
+- [x] HEMU-430X (#98)
 - [x] 3000~4300호대 (#198)
 - [ ] 차장차 (#224) - 수정 필요
 - [x] 침식차 (더미데이터, #278)
+- [x] GTX-A (#340)
 - [x] 탱크 컨테이너 평판화차 (#346)
 - [x] 7호선 청라연장, 인천1호선 검단연장 (#348)
 - [x] 5호선 5차분, 8호선 4차분 (#366)
