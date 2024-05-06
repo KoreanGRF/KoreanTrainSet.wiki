@@ -17,7 +17,7 @@
 - [x] K8x00
 - [x] K5000
 - KTX - 기관차 수정 필요
-  * [ ] EUM
+  * [x] EUM (#470)
   * [x] KTX1N (#427, #437)
   * [ ] KTX2N
   * [ ] KTX2N_PYEONGCHANG
