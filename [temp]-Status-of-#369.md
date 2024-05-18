@@ -23,7 +23,7 @@
   * [ ] KTX2N_PYEONGCHANG
   * [ ] SRT
 - [x] MAUM
-- [x] NDC
+- [ ] NDC
 - [ ] nuriro
 - [x] saemaeul - 전체적인 개선 필요
    * 작업 시 DHC, 새마을호 객차(+ 카페객차), 무궁화호 격하 유선형 객차 등 같은 형상의 차량 스프라이트 모두 교정
