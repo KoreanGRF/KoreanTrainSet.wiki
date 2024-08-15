@@ -58,7 +58,7 @@
 - [x] bulk_cement_car
 - [x] cafe_car (#435)
 - [x] flat_car
-- [ ] generator_car
+- [x] generator_car (#462)
 - [ ] hopper_car - 수정 필요
 - [ ] mail_car
 - mugunghwa_car
